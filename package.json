@@ -1,0 +1,22 @@
+{
+  "name": "tarja-de-pallet",
+  "private": true,
+  "version": "1.0.0",
+  "description": "PWA Tarja de pallet (Vidrala Chile) para generar códigos de barra en bodega",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "icons": "python3 scripts/generate-icons.py"
+  },
+  "dependencies": {
+    "jsbarcode": "^3.11.6",
+    "tesseract.js": "^5.1.1"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5",
+    "vitest": "^3.2.4"
+  }
+}
