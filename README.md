@@ -4,6 +4,8 @@ PWA móvil en español para **Vidrala Chile**. Genera el UPC-A de 12 dígitos de
 
 Sitio: [https://tournique80.github.io/AppCodigoBarra/](https://tournique80.github.io/AppCodigoBarra/)
 
+Enlace público: https://tournique80.github.io/AppCodigoBarra/
+
 ## Uso
 
 1. En **Tarja**, elige la línea (`11`, `12`, `13`, `51`, `52`, `53`) e ingresa campaña y pallet, o toma una foto de la tarja.
